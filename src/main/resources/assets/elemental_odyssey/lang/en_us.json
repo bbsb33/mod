@@ -1,0 +1,4 @@
+{
+  "message.elemental_odyssey.mana": "Mana: %s/%s, overload: %s%%, exhaustion: %ss",
+  "message.elemental_odyssey.cannot_cast": "Cannot cast: not enough mana or Ether Exhaustion is active"
+}

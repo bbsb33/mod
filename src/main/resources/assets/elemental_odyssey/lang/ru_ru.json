@@ -1,0 +1,4 @@
+{
+  "message.elemental_odyssey.mana": "Мана: %s/%s, перегрузка: %s%%, истощение: %s с",
+  "message.elemental_odyssey.cannot_cast": "Нельзя колдовать: не хватает маны или действует эфирное истощение"
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "elemental_odyssey",
+  "version": "${version}",
+  "name": "Elemental Odyssey",
+  "description": "Five elements, mana and overload.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.elementalodyssey.ElementalOdyssey"],
+    "client": ["dev.elementalodyssey.client.ElementalOdysseyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
